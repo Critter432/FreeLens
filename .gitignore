@@ -1,0 +1,21 @@
+# Video logo — too large for GitHub (add your own copy locally)
+ASSPHAT_2026.mp4
+*.mp4
+*.mov
+*.avi
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Temp
+*.tmp
+*.log
